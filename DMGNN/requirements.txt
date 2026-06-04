@@ -1,0 +1,11 @@
+numpy
+scipy
+torch
+torch-geometric
+rasterio
+PyWavelets
+matplotlib
+tqdm
+scikit-learn
+pydensecrf
+
